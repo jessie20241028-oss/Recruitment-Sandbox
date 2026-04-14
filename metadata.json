@@ -1,0 +1,5 @@
+{
+  "name": "招聘沙盒 (Recruitment Sandbox)",
+  "description": "AI 驱动的招聘工具，将原始笔记转换为精炼的 LinkedIn 职位描述和针对性的面试指南。",
+  "requestFramePermissions": []
+}
